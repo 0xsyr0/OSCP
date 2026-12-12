@@ -490,6 +490,7 @@ Thank you for reading.
 | CVE-2026-123158 | *sshole OpenSSH Password Authentication Bypass RCE | https://github.com/0xsyr0/CVE-2026-123158-POC |
 | CVE-2026-142748 | NemesIIS RCE PoC (1) | https://github.com/dinosn/CVE-2026-142748 |
 | CVE-2026-142748 | NemesIIS RCE PoC (2) | https://github.com/AabyssZG/NemesIIS-CVE-2026-142748 |
+| CVE-2026-142748 | NemesIIS RCE PoC (3) | https://github.com/dinosn/CVE-2026-142748-htb-lab |
 
 ##### Miscellaneous Exploits
 
