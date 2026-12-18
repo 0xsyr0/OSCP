@@ -493,6 +493,7 @@ Thank you for reading.
 | CVE-2026-142748 | NemesIIS RCE PoC (3) | https://github.com/dinosn/CVE-2026-142748-htb-lab |
 | CVE-2026-142748 | NemesIIS RCE PoC (4) | https://github.com/stevenyu113228/nemesiis-cve-2026-142748 |
 | CVE-2026-145705 | IIS2Bleed RCE PoC | https://github.com/thecybergeek/iis2bleed-research |
+| CVE-2026-145930 | DirtyWrap LPE | https://github.com/AgusNicco/DirtyWrap |
 
 ##### Miscellaneous Exploits
 
